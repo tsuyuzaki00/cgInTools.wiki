@@ -1,1 +1,1 @@
-Welcome to the cgInTools wiki!
+今後やりたいことをとりあえずメモって行く場所
